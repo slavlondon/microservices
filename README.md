@@ -425,8 +425,3 @@ see https://zipkin.io/
 2. **docker-compose.yml** for the project
 3. Spring Security, Validation & Unit tests 
 4. Missing services: Vault(15), Service (13), API Gateway + Authorization Service
-
-### Author
-
-Slawomir Hadas - [Github](https://github.com/hadasbro)
-
